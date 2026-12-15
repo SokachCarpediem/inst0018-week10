@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather Info</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+      }
+
+      .weather-info {
+        margin-top: 15px;
+        border: 1px solid #ccc;
+        padding: 15px;
+        border-radius: 5px;
+        max-width: 400px;
+      }
+
+      .weather-info h2 {
+        margin-top: 0;
+      }
+
+      .day {
+        margin-top: 10px;
+        padding: 5px;
+        border-bottom: 1px dashed #eee;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>INST0018 our little local weather station</h1>
+    <div id="weather-output" class="weather-info">
+      <p>Fetching weather data...</p>
+    </div>
+
+    <script src="weather.js"></script>
+  </body>
+</html>
